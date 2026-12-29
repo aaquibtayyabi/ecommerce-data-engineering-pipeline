@@ -3,7 +3,8 @@ An end-to-end data engineering project built using Python, Databricks, PySpark, 
 This project simulates an e-commerce data pipeline, from generating raw transactional data to processing it through a Medallion Architecture and producing business-ready analytical datasets for visualization.
 
 
-**Architecture:**
+
+**ARCHITECTURE:**
 
 Python & Pandas → Databricks Auto Loader → Bronze → Silver → Gold → Power BI
 
@@ -14,6 +15,7 @@ Bronze: Raw ingested data.
 Silver: Cleaned and transformed data.
 
 Gold: Aggregated data ready for business intelligence.
+
 
 
 **PROJECT WORKFLOW**
@@ -77,6 +79,7 @@ Units sold per product.
 Revenue per product.
 
 These tables provide business-ready datasets for downstream reporting.
+
 
 **5. Power BI Dashboard**
 
